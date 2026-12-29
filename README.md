@@ -115,7 +115,7 @@ iris |>
   arrange(desc(Mean_Petal_Length))
 ```
 
-Why tidyverse?
+We can see tidyverse format is
 
 - More readable and expressive.
 
