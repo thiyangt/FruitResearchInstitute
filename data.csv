@@ -1,0 +1,111 @@
+Popularity rank,Fruit,Versus points,Energy (kcal),Vitamin C (mg),Fiber (g),Sugars (g),Botanical_Group,Color,Fruit_Form,Growing_Regions,Morphological_Type,Botanical_Fruit_Type,Taxonomic_Order,Genus,Plant_Clade
+1,Kiwi,52,61,92.7,3,8.99,Actinidiaceae,Green,Whole Fruit,"Temperate (New Zealand, China, Italy)",Simple,Berry,Ericales,Actinidia,Dicot
+2,Apple,50,52,4.6,2.4,10.39,Rosaceae,Red,Whole Fruit,Temperate (Global),Simple (Accessory),Pome,Rosales,Malus,Dicot
+3,Mango,51,60,36.4,1.6,13.66,Anacardiaceae,Yellow/Orange,Whole Fruit,"Tropical (South Asia, Americas, Africa)",Simple,Drupe,Sapindales,Mangifera,Dicot
+4,Guava,71,68,228.3,5.4,8.92,Myrtaceae,Green/Pink,Whole Fruit,"Tropical & Subtropical (Americas, Asia)",Simple,Berry,Myrtales,Psidium,Dicot
+5,Banana,59,89,8.7,2.6,12.23,Musaceae,Yellow,Whole Fruit,Tropical (Global),Simple,Berry,Zingiberales,Musa,Monocot
+6,Pomegranate,63,83,10.2,4,13.67,Lythraceae,Red,Whole Fruit,"Subtropical / Arid (Middle East, India, Mediterranean)",Simple,Berry (Balausta),Myrtales,Punica,Dicot
+7,Avocado,82,160,10,6.7,0.66,Lauraceae,Green,Whole Fruit,"Tropical & Subtropical (Mexico, Central America)",Simple,Berry (Single-seeded),Laurales,Persea,Dicot
+8,Durian,60,147,19.7,,,Malvaceae,Green/Yellow,Whole Fruit,Tropical (Southeast Asia),Simple,Loculicidal Capsule,Malvales,Durio,Dicot
+9,Pomelo,42,38,61,,,Rutaceae (Citrus),Yellow/Green,Whole Fruit,Tropical & Subtropical (Southeast Asia),Simple,Hesperidium,Sapindales,Citrus,Dicot
+10,Orange,47,47,53.2,2.4,9.35,Rutaceae (Citrus),Orange,Whole Fruit,Subtropical & Tropical (Global),Simple,Hesperidium,Sapindales,Citrus,Dicot
+11,Pear,45,57,4.3,3.1,9.75,Rosaceae,Green,Whole Fruit,"Temperate (Europe, Asia, North America)",Simple (Accessory),Pome,Rosales,Pyrus,Dicot
+12,Pineapple,50,45,16.9,,8.29,Bromeliaceae,Yellow,Whole Fruit,"Tropical (Costa Rica, Philippines, Brazil)",Multiple (Accessory),Berry (Fused),Poales,Ananas,Monocot
+13,Japanese Persimmon,62,70,7.5,3.6,12.53,Ebenaceae,Orange,Whole Fruit,Temperate & Subtropical (East Asia),Simple,Berry,Ericales,Diospyros,Dicot
+14,Cranberry,54,46,14,3.6,4.27,Ericaceae,Red,Whole Fruit,Temperate (North America),Simple,Berry,Ericales,Vaccinium,Dicot
+15,Papaya,58,43,60.9,1.7,7.82,Caricaceae,Orange,Whole Fruit,"Tropical (Central America, Asia)",Simple,Berry,Brassicales,Carica,Dicot
+16,Nectarine,61,44,5.4,1.7,7.89,Rosaceae,Orange/Red,Whole Fruit,"Temperate (China, Mediterranean, US)",Simple,Drupe,Rosales,Prunus,Dicot
+17,Orange Juice,57,45,50,0.2,8.4,Rutaceae (Citrus),Orange,Juice,Subtropical & Tropical (Global),Simple,Hesperidium,Sapindales,Citrus,Dicot
+18,Peach,50,39,6.6,1.5,8.39,Rosaceae,Orange/Pink,Whole Fruit,"Temperate (China, Europe, US)",Simple,Drupe,Rosales,Prunus,Dicot
+19,Rhubarb,69,21,8,1.8,1.1,Polygonaceae,Red,Whole Fruit (Stalk),"Temperate (Europe, North America, Asia)",Stem/Petiole (Not a Fruit),N/A (Petiole),Caryophyllales,Rheum,Dicot
+20,Soursop,66,66,20.6,3.3,13.54,Annonaceae,Green,Whole Fruit,"Tropical (Americas, Caribbean, SE Asia)",Aggregate,Berry (Syncarp),Magnoliales,Annona,Dicot
+21,Apricot,65,48,10,2,9.24,Rosaceae,Orange,Whole Fruit,"Temperate (Central Asia, Mediterranean)",Simple,Drupe,Rosales,Prunus,Dicot
+22,Carambola,58,31,34.4,2.8,3.98,Oxalidaceae,Yellow,Whole Fruit,Tropical & Subtropical (Southeast Asia),Simple,Berry,Oxalidales,Averrhoa,Dicot
+23,Blueberry,57,57,9.7,2.4,9.96,Ericaceae,Blue,Whole Fruit,"Temperate (North America, Europe)",Simple,Berry,Ericales,Vaccinium,Dicot
+24,Feijoa,54,61,32.9,6.4,8.2,Myrtaceae,Green,Whole Fruit,"Subtropical (South America, New Zealand)",Simple,Berry,Myrtales,Acca,Dicot
+25,Starfruit,57,31,34.4,2.8,3.98,Oxalidaceae,Yellow,Whole Fruit,Tropical & Subtropical (Southeast Asia),Simple,Berry,Oxalidales,Averrhoa,Dicot
+26,Gala Apple,33,57,,2.3,10.37,Rosaceae,Red/Yellow,Whole Fruit,"Temperate (New Zealand, US, Global)",Simple (Accessory),Pome,Rosales,Malus,Dicot
+27,Passion Fruit,92,97,30,10.4,11.2,Passifloraceae,Purple,Whole Fruit,"Tropical & Subtropical (South America, Africa)",Simple,Berry (Pepo-like),Malpighiales,Passiflora,Dicot
+28,Lychee,63,66,71.5,1.3,15.23,Sapindaceae,Red,Whole Fruit,"Subtropical & Tropical (China, SE Asia)",Simple,Drupe / Nut (Arillate),Sapindales,Litchi,Dicot
+29,Kumquat,85,71,43.9,6.5,9.36,Rutaceae (Citrus),Orange,Whole Fruit,"Subtropical (East Asia, US)",Simple,Hesperidium,Sapindales,Citrus,Dicot
+30,Sour Cherry,67,50,10,1.6,8.49,Rosaceae,Red,Whole Fruit,"Temperate (Europe, North America)",Simple,Drupe,Rosales,Prunus,Dicot
+31,Native Persimmon,57,127,66,,,Ebenaceae,Orange,Whole Fruit,Temperate (Eastern North America),Simple,Berry,Ericales,Diospyros,Dicot
+32,Strawberry,53,32,58.8,2,4.89,Rosaceae,Red,Whole Fruit,Temperate (Global),Aggregate (Accessory),Achene (on fleshy receptacle),Rosales,Fragaria,Dicot
+33,Jujube,52,79,69,,,Rhamnaceae,Red/Brown,Whole Fruit,"Temperate & Subtropical (East Asia, Middle East)",Simple,Drupe,Rosales,Ziziphus,Dicot
+34,Watermelon,50,30,8.1,0.4,6.2,Cucurbitaceae,Green/Red,Whole Fruit,Tropical & Temperate (Global),Simple,Pepo,Cucurbitales,Citrullus,Dicot
+35,Mandarin Orange,50,53,26.7,1.8,10.58,Rutaceae (Citrus),Orange,Whole Fruit,"Subtropical (East Asia, Mediterranean)",Simple,Hesperidium,Sapindales,Citrus,Dicot
+36,Gooseberry,50,44,27.7,,,Grossulariaceae,Green,Whole Fruit,"Temperate (Europe, Asia, North America)",Simple,Berry,Saxifragales,Ribes,Dicot
+37,Tangerine,50,53,26.7,1.8,10.58,Rutaceae (Citrus),Orange,Whole Fruit,"Subtropical (East Asia, US, Mediterranean)",Simple,Hesperidium,Sapindales,Citrus,Dicot
+38,Acerola,53,32,1677.6,,,Malpighiaceae,Red,Whole Fruit,"Tropical (Caribbean, Central & South America)",Simple,Drupe,Malpighiales,Malpighia,Dicot
+39,Clementine,53,47,48.8,1.7,9.18,Rutaceae (Citrus),Orange,Whole Fruit,"Subtropical / Mediterranean (Spain, Morocco, US)",Simple,Hesperidium,Sapindales,Citrus,Dicot
+40,Bosc Pear,37,67,2.8,3.1,10.23,Rosaceae,Brown,Whole Fruit,"Temperate (Europe, North America)",Simple (Accessory),Pome,Rosales,Pyrus,Dicot
+41,Raspberry,71,52,26.2,6.5,4.42,Rosaceae,Red,Whole Fruit,"Temperate (Europe, North America)",Aggregate,Drupelet,Rosales,Rubus,Dicot
+42,Blackcurrant,63,63,181,,,Grossulariaceae,Purple/Black,Whole Fruit,"Temperate (Northern Europe, Russia)",Simple,Berry,Saxifragales,Ribes,Dicot
+43,Blackberry,73,43,21,5.3,4.88,Rosaceae,Black,Whole Fruit,"Temperate (Europe, North America)",Aggregate,Drupelet,Rosales,Rubus,Dicot
+44,Custard Apple,62,101,19.2,2.4,,Annonaceae,Green,Whole Fruit,"Tropical (Central America, South Asia)",Aggregate,Berry (Syncarp),Magnoliales,Annona,Dicot
+45,Plum,59,46,9.5,1.4,9.92,Rosaceae,Purple,Whole Fruit,"Temperate (China, Europe, North America)",Simple,Drupe,Rosales,Prunus,Dicot
+46,Prickly Pear,59,41,14,,,Cactaceae,Pink/Green,Whole Fruit,"Arid / Subtropical (Mexico, Mediterranean)",Simple,Berry,Caryophyllales,Opuntia,Dicot
+47,Lemon Juice,59,22,38.7,0.3,2.52,Rutaceae (Citrus),Yellow,Juice,Subtropical / Mediterranean (Global),Simple,Hesperidium,Sapindales,Citrus,Dicot
+48,Sweet Cherry,54,63,7,2.1,12.82,Rosaceae,Red,Whole Fruit,"Temperate (Europe, North America, Turkey)",Simple,Drupe,Rosales,Prunus,Dicot
+49,Cantaloupe Melon,54,34,36.7,0.9,7.86,Cucurbitaceae,Orange,Whole Fruit,Temperate & Subtropical (Global),Simple,Pepo,Cucurbitales,Cucumis,Dicot
+50,Granny Smith Apple,38,58,,2.8,9.59,Rosaceae,Green,Whole Fruit,"Temperate (Australia, US, Global)",Simple (Accessory),Pome,Rosales,Malus,Dicot
+51,Tamarind,100,239,3.5,5.1,38.8,Fabaceae,Brown,Whole Fruit,"Tropical (Africa, South Asia)",Simple,Legume (Pod),Fabales,Tamarindus,Dicot
+52,Hibiscus,75,49,12,,,Malvaceae,Red,Whole Fruit / Calyx,"Tropical & Subtropical (Africa, Americas, Asia)",Calyx (Not True Fruit),Capsule / Fleshy Calyx,Malvales,Hibiscus,Dicot
+53,Florida Orange,51,46,45,2.4,9.14,Rutaceae (Citrus),Orange,Whole Fruit,Subtropical (USA - Florida),Simple,Hesperidium,Sapindales,Citrus,Dicot
+54,Jackfruit,50,95,13.7,1.5,19.08,Moraceae,Green/Yellow,Whole Fruit,Tropical (South & Southeast Asia),Multiple (Accessory),Syncarp (Fused),Rosales,Artocarpus,Dicot
+55,Fig,47,74,2,2.9,16.26,Moraceae,Purple,Whole Fruit,"Mediterranean / Subtropical (Middle East, Europe)",Multiple (Accessory),Syconium,Rosales,Ficus,Dicot
+56,Quince,45,57,15,,,Rosaceae,Yellow,Whole Fruit,"Temperate (Western Asia, Mediterranean)",Simple (Accessory),Pome,Rosales,Cydonia,Dicot
+57,Fuji Apple,33,63,,2.1,11.68,Rosaceae,Red,Whole Fruit,"Temperate (Japan, China, US)",Simple (Accessory),Pome,Rosales,Malus,Dicot
+58,Florida Avocados,86,120,17.4,5.6,2.42,Lauraceae,Green,Whole Fruit,Subtropical / Tropical (USA - Florida),Simple,Berry (Single-seeded),Laurales,Persea,Dicot
+59,Red Currant,77,56,41,4.3,7.37,Grossulariaceae,Red,Whole Fruit,"Temperate (Europe, Russia)",Simple,Berry,Saxifragales,Ribes,Dicot
+60,Lime,64,30,29.1,2.8,1.69,Rutaceae (Citrus),Green,Whole Fruit,Tropical & Subtropical (Global),Simple,Hesperidium,Sapindales,Citrus,Dicot
+61,Elderberry,54,73,36,,,Viburnaceae,Purple/Black,Whole Fruit,"Temperate (Europe, North America)",Simple,Berry-like Drupe,Dipsacales,Sambucus,Dicot
+62,Navel Orange,46,49,59.1,2.2,8.5,Rutaceae (Citrus),Orange,Whole Fruit,"Subtropical (Brazil, US, Mediterranean)",Simple,Hesperidium,Sapindales,Citrus,Dicot
+63,Mulberry,74,43,36.4,1.7,8.1,Moraceae,Purple/Black,Whole Fruit,"Temperate & Subtropical (Asia, Europe, US)",Multiple,Sorosis (Fused Drupelets),Rosales,Morus,Dicot
+64,Asian Pear,57,42,3.8,3.6,7.05,Rosaceae,Yellow/Brown,Whole Fruit,Temperate (East Asia),Simple (Accessory),Pome,Rosales,Pyrus,Dicot
+65,Mamey Sapote,57,124,23,5.4,20.14,Sapotaceae,Brown/Orange,Whole Fruit,"Tropical (Mexico, Central America, Caribbean)",Simple,Berry,Ericales,Pouteria,Dicot
+66,Cherimoya,46,75,12.6,3,12.87,Annonaceae,Green,Whole Fruit,"Subtropical Highlands (Andes, Spain, US)",Aggregate,Berry (Syncarp),Magnoliales,Annona,Dicot
+67,Valencia Orange,39,49,48.5,,,Rutaceae (Citrus),Orange,Whole Fruit,"Subtropical (USA, Spain, Brazil)",Simple,Hesperidium,Sapindales,Citrus,Dicot
+68,Red Delicious Apple,38,59,,2.3,10.48,Rosaceae,Red,Whole Fruit,"Temperate (North America, Global)",Simple (Accessory),Pome,Rosales,Malus,Dicot
+69,Abiyuch,88,69,54.1,5.3,8.55,Sapotaceae,Yellow,Whole Fruit,"Tropical (Amazon Basin, South America)",Simple,Berry,Ericales,Pouteria,Dicot
+70,Sugar Apples,64,94,36.3,4.4,,Annonaceae,Green,Whole Fruit,"Tropical (Caribbean, Americas, SE Asia)",Aggregate,Berry (Syncarp),Magnoliales,Annona,Dicot
+71,Honeydew Melon,49,36,18,0.8,8.12,Cucurbitaceae,Green,Whole Fruit,Temperate & Subtropical (Global),Simple,Pepo,Cucurbitales,Cucumis,Dicot
+72,Red Anjou Pear,36,62,5.2,3,9.54,Rosaceae,Red,Whole Fruit,Temperate (USA - Pacific Northwest),Simple (Accessory),Pome,Rosales,Pyrus,Dicot
+73,Bartlett Pear,36,63,4.4,3.1,9.69,Rosaceae,Yellow/Green,Whole Fruit,"Temperate (Europe, North America)",Simple (Accessory),Pome,Rosales,Pyrus,Dicot
+74,Plantain,63,122,18.4,2.3,15,Musaceae,Yellow/Green,Whole Fruit,"Tropical (Africa, Americas, Asia)",Simple,Berry,Zingiberales,Musa,Monocot
+75,White Grapefruit,61,33,33.3,1.1,7.31,Rutaceae (Citrus),Yellow,Whole Fruit,"Subtropical (USA, Caribbean, Mediterranean)",Simple,Hesperidium,Sapindales,Citrus,Dicot
+76,Acerola Juice,59,23,1600,0.3,4.5,Malpighiaceae,Red,Juice,"Tropical (Caribbean, Central & South America)",Simple,Drupe,Malpighiales,Malpighia,Dicot
+77,Tangerine Juice,56,43,31,0.2,9.9,Rutaceae (Citrus),Orange,Juice,"Subtropical (East Asia, US, Mediterranean)",Simple,Hesperidium,Sapindales,Citrus,Dicot
+78,Carissa,52,62,38,,,Apocynaceae,Red,Whole Fruit,Subtropical & Tropical (Southern Africa),Simple,Berry,Gentianales,Carissa,Dicot
+79,Lime Juice,52,25,30,0.4,1.69,Rutaceae (Citrus),Green,Juice,Tropical & Subtropical (Global),Simple,Hesperidium,Sapindales,Citrus,Dicot
+80,Golden Delicious Apple,41,57,,2.4,10.04,Rosaceae,Yellow,Whole Fruit,"Temperate (North America, Europe)",Simple (Accessory),Pome,Rosales,Malus,Dicot
+81,Green Anjou Pear,39,66,4.4,3.1,9.73,Rosaceae,Green,Whole Fruit,"Temperate (France, USA - Pacific Northwest)",Simple (Accessory),Pome,Rosales,Pyrus,Dicot
+82,Longan,36,60,84,,,Sapindaceae,Brown,Whole Fruit,"Subtropical & Tropical (Southeast Asia, China)",Simple,Drupe / Nut (Arillate),Sapindales,Dimocarpus,Dicot
+83,Rowal,95,111,25.8,6.2,14.1,Achariaceae,Brown,Whole Fruit,Tropical (Southeast Asia),Simple,Berry,Malpighiales,Pangium,Dicot
+84,Lemon Peel,76,47,129,10.6,4.17,Rutaceae (Citrus),Yellow,Peel / Zest,Subtropical / Mediterranean (Global),Simple,Hesperidium,Sapindales,Citrus,Dicot
+85,Breadfruit,63,103,29,4.9,11,Moraceae,Green,Whole Fruit,"Tropical (Pacific Islands, Caribbean, SE Asia)",Multiple (Accessory),Syncarp (Fused),Rosales,Artocarpus,Dicot
+86,Lemon (without peel),62,29,53,2.8,2.5,Rutaceae (Citrus),Yellow,Whole Fruit,Subtropical / Mediterranean (Global),Simple,Hesperidium,Sapindales,Citrus,Dicot
+87,Sapodilla,47,83,14.7,,,Sapotaceae,Brown,Whole Fruit,"Tropical (Central America, South Asia)",Simple,Berry,Ericales,Manilkara,Dicot
+88,Rose Apple,37,25,22.3,,,Myrtaceae,Pink/Yellow,Whole Fruit,Tropical (Southeast Asia),Simple,Berry,Myrtales,Syzygium,Dicot
+89,California Avocados,92,167,8.8,6.8,0.3,Lauraceae,Green,Whole Fruit,Mediterranean / Subtropical (USA - California),Simple,Berry (Single-seeded),Laurales,Persea,Dicot
+90,White Currant,79,56,41,4.3,7.37,Grossulariaceae,White,Whole Fruit,Temperate (Northern Europe),Simple,Berry,Saxifragales,Ribes,Dicot
+91,Loquat,57,47,1,,,Rosaceae,Orange/Yellow,Whole Fruit,"Subtropical (East Asia, Mediterranean)",Simple (Accessory),Pome,Rosales,Eriobotrya,Dicot
+92,White Grapefruit Juice,49,39,38,0.1,9.1,Rutaceae (Citrus),Yellow,Juice,"Subtropical (USA, Caribbean, Mediterranean)",Simple,Hesperidium,Sapindales,Citrus,Dicot
+93,Crabapple,41,76,8,,,Rosaceae,Red,Whole Fruit,"Temperate (North America, Europe, Asia)",Simple (Accessory),Pome,Rosales,Malus,Dicot
+94,Groundcherry,77,53,11,,,Solanaceae,Yellow/Orange,Whole Fruit,Temperate & Subtropical (Americas),Simple,Berry,Solanales,Physalis,Dicot
+95,Muscadine Grape,62,57,6.5,,,Vitaceae,Purple,Whole Fruit,Subtropical / Warm Temperate (Southeastern US),Simple,Berry,Vitales,Vitis,Dicot
+96,Mamey Apple,53,51,14,,,Calophyllaceae,Brown/Orange,Whole Fruit,"Tropical (Caribbean, Central & South America)",Simple,Berry / Drupe,Malpighiales,Mammea,Dicot
+97,Strawberry Guava,53,69,37,5.4,,Myrtaceae,Red,Whole Fruit,"Tropical & Subtropical (Brazil, Hawaii)",Simple,Berry,Myrtales,Psidium,Dicot
+98,Java Plum,47,60,14.3,,,Myrtaceae,Purple,Whole Fruit,Tropical (South & Southeast Asia),Simple,Berry / Drupe,Myrtales,Syzygium,Dicot
+99,Surinam Cherry,47,33,26.3,,,Myrtaceae,Red,Whole Fruit,Tropical & Subtropical (South America),Simple,Berry,Myrtales,Eugenia,Dicot
+100,Purple Passion Fruit Juice,62,51,29.8,0.2,13.4,Passifloraceae,Purple,Juice,"Tropical & Subtropical (South America, Africa)",Simple,Berry (Pepo-like),Malpighiales,Passiflora,Dicot
+101,Yellow Passion Fruit Juice,65,60,18.2,0.2,14.25,Passifloraceae,Yellow,Juice,"Tropical & Subtropical (South America, Asia)",Simple,Berry (Pepo-like),Malpighiales,Passiflora,Dicot
+102,Casaba Melon,62,28,21.8,0.9,5.69,Cucurbitaceae,Yellow,Whole Fruit,"Arid / Warm Temperate (Western Asia, US)",Simple,Pepo,Cucurbitales,Cucumis,Dicot
+103,Florida Grapefruit (pink and red),56,30,37,,,Rutaceae (Citrus),Pink/Red,Whole Fruit,Subtropical (USA - Florida),Simple,Hesperidium,Sapindales,Citrus,Dicot
+104,White Grapefruit (Florida),47,32,37,,,Rutaceae (Citrus),Yellow,Whole Fruit,Subtropical (USA - Florida),Simple,Hesperidium,Sapindales,Citrus,Dicot
+105,Pink Grapefruit Juice,44,39,38,,,Rutaceae (Citrus),Pink,Juice,"Subtropical (USA, Mediterranean)",Simple,Hesperidium,Sapindales,Citrus,Dicot
+106,Oheloberry,40,28,6,,,Ericaceae,Red,Whole Fruit,Tropical Highlands (USA - Hawaii),Simple,Berry,Ericales,Vaccinium,Dicot
+107,Granadilla,,,,,,Passifloraceae,Orange,Whole Fruit,"Tropical Highlands (Andes, South America)",Simple,Berry (Pepo-like),Malpighiales,Passiflora,Dicot
+108,Extra Sweet Pineapple,41,51,56.4,1.4,10.32,Bromeliaceae,Yellow,Whole Fruit,"Tropical (Costa Rica, Central America)",Multiple (Accessory),Berry (Fused),Poales,Ananas,Monocot
+109,White Grapefruit (California),56,37,33.3,,,Rutaceae (Citrus),Yellow,Whole Fruit,Mediterranean / Subtropical (USA - California),Simple,Hesperidium,Sapindales,Citrus,Dicot
+,Zespri SunGold Kiwifruit,66,63,161.3,1.4,12.3,Actinidiaceae,Yellow,Whole Fruit,"Temperate (New Zealand, Italy)",Simple,Berry,Ericales,Actinidia,Dicot
