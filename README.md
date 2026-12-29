@@ -119,6 +119,14 @@ Why tidyverse?
 
 - More readable and expressive.
 
+- The pipe operator |> communicates the sequence of operations.
+
+- Each step is readable independently.
+
+- The code follows the natural flow of data processing.
+
+- Easier to debug, maintain and extend.
+
 
 ## Why use Tidyverse?
 
